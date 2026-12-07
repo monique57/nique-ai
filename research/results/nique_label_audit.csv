@@ -1,0 +1,61 @@
+﻿dialogue_id,speaker,gold_provisional,returned_tone,predicted,matching_categories,reason
+NQ-26-01,A,calm,Direct and pragmatic,UNMAPPED,-,no matching category
+NQ-26-01,B,defensive,Defensive and explanatory,defensive,defensive,correct
+NQ-26-02,A,defensive,Defensive and explanatory,defensive,defensive,correct
+NQ-26-02,B,sarcastic,Sarcastic and frustrated,UNMAPPED,sarcastic | frustrated,multiple categories
+NQ-26-03,A,sarcastic,Sarcastic and frustrated,UNMAPPED,sarcastic | frustrated,multiple categories
+NQ-26-03,B,frustrated,Exhausted and direct,UNMAPPED,-,no matching category
+NQ-26-04,A,frustrated,Frustrated and stressed,frustrated,frustrated,correct
+NQ-26-04,B,supportive,Calm and supportive,UNMAPPED,supportive | calm,multiple categories
+NQ-26-05,A,supportive,Supportive and helpful,supportive,supportive,correct
+NQ-26-05,B,apologetic,Apologetic and reflective,apologetic,apologetic,correct
+NQ-26-06,A,apologetic,Regretful and accountable,apologetic,apologetic,correct
+NQ-26-06,B,calm,Pragmatic and focused,UNMAPPED,-,no matching category
+NQ-27-01,A,calm,Inquiring,UNMAPPED,-,no matching category
+NQ-27-01,B,sarcastic,Sarcastic,sarcastic,sarcastic,correct
+NQ-27-02,A,defensive,Defensive,defensive,defensive,correct
+NQ-27-02,B,frustrated,Frustrated,frustrated,frustrated,correct
+NQ-27-03,A,sarcastic,Frustrated and sarcastic,UNMAPPED,sarcastic | frustrated,multiple categories
+NQ-27-03,B,supportive,Supportive and calm,UNMAPPED,supportive | calm,multiple categories
+NQ-27-04,A,frustrated,Frustrated and direct,frustrated,frustrated,correct
+NQ-27-04,B,apologetic,Apologetic and accountable,apologetic,apologetic,correct
+NQ-27-05,A,supportive,Helpful and supportive,supportive,supportive,correct
+NQ-27-05,B,calm,Cooperative and pragmatic,calm,calm,correct
+NQ-27-06,A,apologetic,Accountable,UNMAPPED,-,no matching category
+NQ-27-06,B,defensive,Defensive,defensive,defensive,correct
+NQ-28-01,A,calm,Collaborative and cautious,UNMAPPED,-,no matching category
+NQ-28-01,B,frustrated,Frustrated and overwhelmed,frustrated,frustrated,correct
+NQ-28-02,A,defensive,Explanatory and defensive,defensive,defensive,correct
+NQ-28-02,B,supportive,Collaborative and supportive,supportive,supportive,correct
+NQ-28-03,A,sarcastic,Sarcastic,sarcastic,sarcastic,correct
+NQ-28-03,B,apologetic,Apologetic,apologetic,apologetic,correct
+NQ-28-04,A,frustrated,Frustrated,frustrated,frustrated,correct
+NQ-28-04,B,calm,Accommodating,UNMAPPED,-,no matching category
+NQ-28-05,A,supportive,Empathetic and cooperative,UNMAPPED,supportive | calm,multiple categories
+NQ-28-05,B,defensive,Defensive and explanatory,defensive,defensive,correct
+NQ-28-06,A,apologetic,Apologetic and accountable,apologetic,apologetic,correct
+NQ-28-06,B,sarcastic,Sarcastic and frustrated,UNMAPPED,sarcastic | frustrated,multiple categories
+NQ-29-01,A,calm,Direct and observant,UNMAPPED,-,no matching category
+NQ-29-01,B,supportive,Cooperative and supportive,UNMAPPED,supportive | calm,multiple categories
+NQ-29-02,A,defensive,Defensive and explanatory,defensive,defensive,correct
+NQ-29-02,B,apologetic,Accountable and apologetic,apologetic,apologetic,correct
+NQ-29-03,A,sarcastic,Sarcastic,sarcastic,sarcastic,correct
+NQ-29-03,B,calm,Calm and pragmatic,calm,calm,correct
+NQ-29-04,A,frustrated,Frustrated,frustrated,frustrated,correct
+NQ-29-04,B,defensive,Defensive,defensive,defensive,correct
+NQ-29-05,A,supportive,Supportive and helpful,supportive,supportive,correct
+NQ-29-05,B,sarcastic,Sarcastic and defensive,UNMAPPED,sarcastic | defensive,multiple categories
+NQ-29-06,A,apologetic,Apologetic and accountable,apologetic,apologetic,correct
+NQ-29-06,B,frustrated,Frustrated and honest,frustrated,frustrated,correct
+NQ-30-01,A,calm,Direct and inquiring,UNMAPPED,-,no matching category
+NQ-30-01,B,apologetic,Accountable and apologetic,apologetic,apologetic,correct
+NQ-30-02,A,defensive,Defensive,defensive,defensive,correct
+NQ-30-02,B,calm,Accommodating,UNMAPPED,-,no matching category
+NQ-30-03,A,sarcastic,Sarcastic and annoyed,UNMAPPED,sarcastic | frustrated,multiple categories
+NQ-30-03,B,defensive,Defensive and explanatory,defensive,defensive,correct
+NQ-30-04,A,frustrated,Frustrated and direct,frustrated,frustrated,correct
+NQ-30-04,B,sarcastic,Sarcastic and ironic,sarcastic,sarcastic,correct
+NQ-30-05,A,supportive,Supportive and proactive,supportive,supportive,correct
+NQ-30-05,B,frustrated,Vulnerable and frustrated,frustrated,frustrated,correct
+NQ-30-06,A,apologetic,Apologetic and accountable,apologetic,apologetic,correct
+NQ-30-06,B,supportive,Supportive and collaborative,supportive,supportive,correct

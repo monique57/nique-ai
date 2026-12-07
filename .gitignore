@@ -1,0 +1,42 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.credentials.json
+*service-account*.json
+
+# Dependencies / caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.npm/
+.cache/
+
+# Logs and OS artifacts
+*.log
+.DS_Store
+Thumbs.db
+
+# Backups and archives
+*.zip
+*.rar
+*.7z
+*_BACKUP.csv
+*_backup.csv
+_Archived_Unneeded_Files/
+
+# Raw model payloads should not be public by accident
+research/results/nique_live_raw.jsonl
+
+# Identity-bearing submission copies are private by default
+submission_private/
+
+# Local testing output
+.coverage/
+coverage/

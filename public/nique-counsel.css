@@ -1,0 +1,117 @@
+.surface { background:linear-gradient(145deg,#fffaf1,#f6eadd); border:1px solid #fff3e9; }
+.feature-card { border:1px solid #fff6ed; box-shadow:inset 0 2px 3px #fff9,0 15px 23px #17061073; }
+.feature-lilac { background:linear-gradient(145deg,#f1d6d8,#f8ece2); }
+.feature-rose { background:linear-gradient(145deg,#e8c8c6,#f8e4dc); }
+.feature-apricot { background:linear-gradient(145deg,#f4ddb8,#faeedb); }
+.feature-sage { background:linear-gradient(145deg,#cbd8b9,#e8eedc); }
+.feature-card h3 { color:#4e2437; }
+.feature-card p { color:#52434b; }
+.insights-section>.section-heading h2,.history-section>.section-heading h2 { color:#fff3e8; }
+.insights-section>.section-heading .section-overline,.history-section>.section-heading .section-overline { color:#c4d4a3; }
+.history-controls p { color:#f1dde3; }
+.privacy-section { background:linear-gradient(115deg,#fff8e9,#dfe8cb); }
+.bottom-banner { background:linear-gradient(115deg,#8e3653,#522237 55%,#65784a); }
+.footer { color:#ead8df; }
+/* Avatar uses a real 3x3 sprite image stored in public/. */
+.hero-art { width:310px; height:295px; filter:none; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; z-index:2; }
+.counsel-hero-frame { position:relative; width:245px; height:245px; overflow:hidden; border-radius:42% 42% 28% 28%; border:2px solid #f3dcc8; background:#f7e9d6; box-shadow:inset 0 3px 5px #fff,0 14px 26px #1d0b1a99; transform:rotate(2deg); }
+.counsel-face { background-image:url('nique-counsel-expressions.webp'); background-repeat:no-repeat; background-size:300% 300%; background-position:0% 0%; }
+.counsel-face[data-mood='fair']{background-position:0% 0%;}
+.counsel-face[data-mood='thoughtful']{background-position:50% 0%;}
+.counsel-face[data-mood='gentle']{background-position:100% 0%;}
+.counsel-face[data-mood='sassy']{background-position:0% 50%;}
+.counsel-face[data-mood='happy']{background-position:50% 50%;}
+.counsel-face[data-mood='concerned']{background-position:100% 50%;}
+.counsel-face[data-mood='serious']{background-position:0% 100%;}
+.counsel-face[data-mood='skeptical']{background-position:50% 100%;}
+.counsel-face[data-mood='curious']{background-position:100% 100%;}
+.counsel-hero-frame .counsel-face { width:100%; height:100%; }
+.counsel-sparkle { position:absolute; right:10px; top:8px; z-index:3; color:#e3bc6a; font-size:35px; text-shadow:0 2px 8px #56253a; }
+.counsel-hero-name { color:#ffebd4; font-size:13px; font-weight:900; letter-spacing:.06em; text-shadow:0 2px 5px #28091b; }
+.counsel-hero-name span { color:#d2dbac; }
+/* Live-result companion, always clearly labeled as an illustration. */
+.counsel-result-panel { display:flex; align-items:center; gap:18px; margin:0 0 16px; padding:15px 19px; background:linear-gradient(125deg,#e7ddc5,#f7eadd 65%,#cbd6ad); color:#382632; border:1px solid #fff7ed; border-radius:25px; box-shadow:inset 0 2px 4px #fff9,0 14px 25px #13061080; }
+.counsel-result-avatar { width:104px; height:104px; flex:0 0 104px; border-radius:24px; border:2px solid #fff8eb; box-shadow:0 5px 12px #4c24364d; }
+.counsel-result-copy { flex:1; min-width:0; }
+.counsel-eyebrow { color:#5d6e40; font-size:10px; font-weight:900; letter-spacing:.12em; margin-bottom:3px; }
+.counsel-result-copy strong { display:block; color:#612d40; font-size:19px; line-height:1.15; }
+.counsel-result-copy p { color:#443b32; font-size:13px; margin:5px 0 3px; }
+.counsel-result-copy small { display:block; color:#675954; font-size:10px; line-height:1.4; }
+.counsel-picker-label { display:flex; align-items:center; gap:9px; flex-wrap:wrap; font-size:11px; font-weight:800; color:#5b443e; margin-top:9px; }
+.counsel-picker-label select { background:#fff9ed; color:#49253a; padding:6px 9px; border:1px solid #cdbab0; border-radius:12px; font:inherit; max-width:190px; }
+.counsel-pop .counsel-result-avatar { animation:counsel-pop .45s ease both; }
+@keyframes counsel-pop { 0% { transform:scale(.93) rotate(-2deg); } 65% {transform:scale(1.035) rotate(1deg);} 100% {transform:scale(1);} }
+/* Perspective scrolling with no sticky trapping or scroll hijacking. */
+.nique-3d-ready .nique-3d-reveal { opacity:0; transform:perspective(1000px) rotateX(5deg) translateY(40px) scale(.97); transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1); transform-origin:center top; }
+.nique-3d-ready .nique-3d-reveal.nique-in-view { opacity:1; transform:perspective(1000px) rotateX(0) translateY(0) scale(1); }
+.feature-row { perspective:1200px; }
+.feature-card:hover, .nique-3d-ready .feature-card.nique-in-view:hover { transform:perspective(1000px) translateY(-7px) rotateX(3deg) translateZ(8px); box-shadow:0 20px 28px #1a071485; }
+@media (max-width:1050px) { .hero-art { width:240px; } .counsel-hero-frame {width:195px;height:195px;} }
+@media (max-width:690px) {
+  .hero {min-height:280px;}
+  .hero-art {width:160px;height:190px;right:-52px;top:40px;opacity:.35;pointer-events:none;}
+  .counsel-hero-frame {width:155px;height:155px;}
+  .counsel-hero-name {display:none;}
+  .counsel-result-panel {padding:12px;gap:10px;}
+  .counsel-result-avatar {width:76px;height:76px;flex-basis:76px;border-radius:16px;}
+  .counsel-result-copy strong {font-size:16px;}
+  .counsel-eyebrow {font-size:9px;}
+  .feature-card:hover {transform:translateY(-3px);}
+}
+@media (prefers-reduced-motion:reduce) {
+  .nique-3d-ready .nique-3d-reveal {opacity:1!important;transform:none!important;transition:none!important;}
+  .counsel-pop .counsel-result-avatar {animation:none!important;}
+}
+@media print { .counsel-result-panel {display:none!important;} }
+
+
+/* ===================================
+   NIQUE — 3D SCROLL-LINKED ANIMATIONS
+   =================================== */
+
+.nique-scroll-card {
+  --depth: 1;
+  --tilt: -4deg;
+
+  transform-origin: center top;
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+
+  transform:
+    perspective(1100px)
+    translateY(calc((1 - var(--depth)) * 85px))
+    rotateX(calc((1 - var(--depth)) * 14deg))
+    rotateY(calc((1 - var(--depth)) * var(--tilt)))
+    scale(calc(0.91 + var(--depth) * 0.09));
+
+  opacity: calc(0.55 + var(--depth) * 0.45);
+
+  transition:
+    transform 120ms ease-out,
+    opacity 120ms ease-out;
+}
+
+/* More pronounced 3D depth on feature cards */
+.feature-row {
+  perspective: 1200px;
+}
+
+.feature-card.nique-scroll-card:hover {
+  transform:
+    perspective(1100px)
+    translateY(-8px)
+    rotateX(3deg)
+    scale(1.025);
+
+  box-shadow: 0 23px 35px rgba(20, 5, 13, 0.45);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .nique-scroll-card {
+    transform: none !important;
+    opacity: 1 !important;
+    transition: none !important;
+  }
+}
+

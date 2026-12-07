@@ -1,0 +1,39 @@
+{
+  "dialogues": 30,
+  "speaker_predictions": 60,
+  "mapped": 40,
+  "unmapped": 20,
+  "no_matching_category": 10,
+  "multiple_matching_categories": 10,
+  "mapping_inconsistency": 0,
+  "mapped_correct": 40,
+  "mapped_incorrect": 0,
+  "gold_class_distribution": {
+    "calm": 10,
+    "defensive": 10,
+    "sarcastic": 10,
+    "frustrated": 10,
+    "supportive": 10,
+    "apologetic": 10
+  },
+  "unmapped_phrases": {
+    "Sarcastic and frustrated": 3,
+    "Accommodating": 2,
+    "Direct and pragmatic": 1,
+    "Exhausted and direct": 1,
+    "Calm and supportive": 1,
+    "Pragmatic and focused": 1,
+    "Inquiring": 1,
+    "Frustrated and sarcastic": 1,
+    "Supportive and calm": 1,
+    "Accountable": 1,
+    "Collaborative and cautious": 1,
+    "Empathetic and cooperative": 1,
+    "Direct and observant": 1,
+    "Cooperative and supportive": 1,
+    "Sarcastic and defensive": 1,
+    "Direct and inquiring": 1,
+    "Sarcastic and annoyed": 1
+  },
+  "warning": "Read-only audit; labels are synthetic and provisional. Do not tune a mapping on held-out test labels."
+}

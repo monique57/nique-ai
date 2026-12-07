@@ -1,0 +1,13 @@
+{
+  "system": "Live Nique / Gemini",
+  "evaluation_type": "complete",
+  "dialogues_evaluated": 30,
+  "speaker_samples": 60,
+  "mapping_coverage": 0.6667,
+  "accuracy_including_unmapped_as_wrong": 0.6667,
+  "precision_macro": 1.0,
+  "recall_macro": 0.6667,
+  "f1_macro": 0.7582,
+  "roc_auc_macro_ovr": null,
+  "note": "Nique currently returns descriptive free-text tone phrases, not calibrated class probabilities; ROC-AUC is not valid for this system. UNMAPPED labels count as mistakes. Partial runs must not be compared as if they used the full test set."
+}

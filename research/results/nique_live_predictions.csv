@@ -1,0 +1,31 @@
+﻿dialogue_id,gold_a,gold_b,raw_tone_a,raw_tone_b,pred_a,pred_b,model_used,seconds
+NQ-26-01,calm,defensive,Direct and pragmatic,Defensive and explanatory,UNMAPPED,defensive,gemini-3.5-flash-lite,3.11
+NQ-26-02,defensive,sarcastic,Defensive and explanatory,Sarcastic and frustrated,defensive,UNMAPPED,gemini-3.5-flash-lite,1.48
+NQ-26-03,sarcastic,frustrated,Sarcastic and frustrated,Exhausted and direct,UNMAPPED,UNMAPPED,gemini-3.5-flash-lite,1.6
+NQ-26-04,frustrated,supportive,Frustrated and stressed,Calm and supportive,frustrated,UNMAPPED,gemini-3.5-flash-lite,1.8
+NQ-26-05,supportive,apologetic,Supportive and helpful,Apologetic and reflective,supportive,apologetic,gemini-3.5-flash-lite,1.48
+NQ-26-06,apologetic,calm,Regretful and accountable,Pragmatic and focused,apologetic,UNMAPPED,gemini-3.5-flash-lite,1.47
+NQ-27-01,calm,sarcastic,Inquiring,Sarcastic,UNMAPPED,sarcastic,gemini-3.5-flash-lite,1.83
+NQ-27-02,defensive,frustrated,Defensive,Frustrated,defensive,frustrated,gemini-3.5-flash-lite,1.56
+NQ-27-03,sarcastic,supportive,Frustrated and sarcastic,Supportive and calm,UNMAPPED,UNMAPPED,gemini-3.5-flash-lite,1.38
+NQ-27-04,frustrated,apologetic,Frustrated and direct,Apologetic and accountable,frustrated,apologetic,gemini-3.5-flash-lite,1.86
+NQ-27-05,supportive,calm,Helpful and supportive,Cooperative and pragmatic,supportive,calm,gemini-3.5-flash-lite,1.49
+NQ-27-06,apologetic,defensive,Accountable,Defensive,UNMAPPED,defensive,gemini-3.5-flash-lite,1.68
+NQ-28-01,calm,frustrated,Collaborative and cautious,Frustrated and overwhelmed,UNMAPPED,frustrated,gemini-3.5-flash-lite,1.67
+NQ-28-02,defensive,supportive,Explanatory and defensive,Collaborative and supportive,defensive,supportive,gemini-3.5-flash-lite,1.78
+NQ-28-03,sarcastic,apologetic,Sarcastic,Apologetic,sarcastic,apologetic,gemini-3.5-flash-lite,1.26
+NQ-28-04,frustrated,calm,Frustrated,Accommodating,frustrated,UNMAPPED,gemini-3.5-flash-lite,1.42
+NQ-28-05,supportive,defensive,Empathetic and cooperative,Defensive and explanatory,UNMAPPED,defensive,gemini-3.5-flash-lite,1.66
+NQ-28-06,apologetic,sarcastic,Apologetic and accountable,Sarcastic and frustrated,apologetic,UNMAPPED,gemini-3.5-flash-lite,1.74
+NQ-29-01,calm,supportive,Direct and observant,Cooperative and supportive,UNMAPPED,UNMAPPED,gemini-3.5-flash-lite,1.4
+NQ-29-02,defensive,apologetic,Defensive and explanatory,Accountable and apologetic,defensive,apologetic,gemini-3.5-flash-lite,1.81
+NQ-29-03,sarcastic,calm,Sarcastic,Calm and pragmatic,sarcastic,calm,gemini-3.5-flash-lite,1.34
+NQ-29-04,frustrated,defensive,Frustrated,Defensive,frustrated,defensive,gemini-3.5-flash-lite,2.0
+NQ-29-05,supportive,sarcastic,Supportive and helpful,Sarcastic and defensive,supportive,UNMAPPED,gemini-3.5-flash-lite,1.57
+NQ-29-06,apologetic,frustrated,Apologetic and accountable,Frustrated and honest,apologetic,frustrated,gemini-3.5-flash-lite,3.39
+NQ-30-01,calm,apologetic,Direct and inquiring,Accountable and apologetic,UNMAPPED,apologetic,gemini-3.5-flash-lite,1.52
+NQ-30-02,defensive,calm,Defensive,Accommodating,defensive,UNMAPPED,gemini-3.5-flash-lite,1.51
+NQ-30-03,sarcastic,defensive,Sarcastic and annoyed,Defensive and explanatory,UNMAPPED,defensive,gemini-3.5-flash-lite,1.56
+NQ-30-04,frustrated,sarcastic,Frustrated and direct,Sarcastic and ironic,frustrated,sarcastic,gemini-3.5-flash-lite,1.62
+NQ-30-05,supportive,frustrated,Supportive and proactive,Vulnerable and frustrated,supportive,frustrated,gemini-3.5-flash-lite,1.63
+NQ-30-06,apologetic,supportive,Apologetic and accountable,Supportive and collaborative,apologetic,supportive,gemini-3.5-flash-lite,1.3

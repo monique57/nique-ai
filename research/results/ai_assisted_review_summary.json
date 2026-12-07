@@ -1,0 +1,20 @@
+{
+  "review_type": "AI-assisted review, not independent human validation",
+  "conversations_scored": 30,
+  "score_total": 329,
+  "max_possible": 360,
+  "mean_score_of_12": 10.967,
+  "median_score_of_12": 11.0,
+  "at_least_10_of_12": 28,
+  "below_10_of_12": 2,
+  "criterion_means_out_of_2": {
+    "score_summary": 1.867,
+    "score_speaker_attribution": 2,
+    "score_evidence": 2,
+    "score_fairness": 1.9,
+    "score_suggestions": 1.8,
+    "score_uncertainty": 1.4
+  },
+  "automatic_quotation_audit": "92 quotations marked valid by source script; exact excerpt membership independently rechecked by this script",
+  "interpretation": "Authoritative score claims and independent generalizability are not established: AI-assisted judgment, synthetic pilot dataset, and no blinded human adjudication."
+}

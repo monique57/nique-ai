@@ -1,0 +1,93 @@
+﻿dialogue_id,speaker,quoted_evidence,exact_in_speaker_text,evidence_status,source_utterance
+NQ-26-01,Luca,I see that the demo account stopped working before the meeting.,YES,VALID,I see that the demo account stopped working before the meeting. Let us review the demo together when there is time.
+NQ-26-01,Luca,Let us review the demo together when there is time.,YES,VALID,I see that the demo account stopped working before the meeting. Let us review the demo together when there is time.
+NQ-26-01,Ines,I had to make a choice because the login permissions expired.,YES,VALID,I had to make a choice because the login permissions expired. Please consider my position too.
+NQ-26-01,Ines,Please consider my position too.,YES,VALID,I had to make a choice because the login permissions expired. Please consider my position too.
+NQ-26-02,Luca,I felt I had no option but to act: the login permissions expired.,YES,VALID,I felt I had no option but to act: the login permissions expired. I was trying to help with the demo.
+NQ-26-02,Luca,I was trying to help with the demo.,YES,VALID,I felt I had no option but to act: the login permissions expired. I was trying to help with the demo.
+NQ-26-02,Ines,"Wonderful, apparently dealing with the demo is effortless now.",YES,VALID,"Wonderful, apparently dealing with the demo is effortless now. Good to know."
+NQ-26-03,Luca,"Oh, fantastic, the demo account stopped working before the meeting.",YES,VALID,"Oh, fantastic, the demo account stopped working before the meeting. What a wonderfully smooth way to handle the demo."
+NQ-26-03,Luca,What a wonderfully smooth way to handle the demo.,YES,VALID,"Oh, fantastic, the demo account stopped working before the meeting. What a wonderfully smooth way to handle the demo."
+NQ-26-03,Ines,"This has been difficult for me as well, and I am tired of the confusion.",YES,VALID,"This has been difficult for me as well, and I am tired of the confusion."
+NQ-26-04,Luca,This is getting exhausting: the demo account stopped working before the meeting.,YES,VALID,This is getting exhausting: the demo account stopped working before the meeting. I needed a warning.
+NQ-26-04,Luca,I needed a warning.,YES,VALID,This is getting exhausting: the demo account stopped working before the meeting. I needed a warning.
+NQ-26-04,Ines,We can sort this out together.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-26-04,Ines,I am happy to help where I can.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-26-05,Luca,I am happy to help with the demo if that eases the pressure.,YES,VALID,You have a lot going on. I am happy to help with the demo if that eases the pressure.
+NQ-26-05,Ines,I am sorry I did not keep you informed. I should have said something sooner.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-26-06,Luca,I am sorry I reset the demo account without speaking to you.,YES,VALID,I am sorry I reset the demo account without speaking to you. I should have checked first.
+NQ-26-06,Luca,I should have checked first.,YES,VALID,I am sorry I reset the demo account without speaking to you. I should have checked first.
+NQ-26-06,Ines,I understand. Let us agree on the next step and update the group.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-27-01,Sena,Can we clarify the plan?,YES,VALID,I wanted to check something: the agenda was altered just before the vote. Can we clarify the plan?
+NQ-27-01,Nuri,"Wonderful, apparently dealing with the neighborhood meeting is effortless now.",YES,VALID,"Wonderful, apparently dealing with the neighborhood meeting is effortless now. Good to know."
+NQ-27-02,Sena,I only amended the agenda because new questions came from residents; I do not think that makes me careless.,YES,VALID,I only amended the agenda because new questions came from residents; I do not think that makes me careless.
+NQ-27-02,Nuri,"This has been difficult for me as well, and I am tired of the confusion.",YES,VALID,"This has been difficult for me as well, and I am tired of the confusion."
+NQ-27-03,Sena,"Brilliant, apparently the agenda was altered just before the vote is our new plan.",YES,VALID,"Brilliant, apparently the agenda was altered just before the vote is our new plan. Very helpful indeed."
+NQ-27-03,Nuri,We can sort this out together.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-27-04,Sena,I cannot keep rearranging everything because the agenda was altered just before the vote.,YES,VALID,I cannot keep rearranging everything because the agenda was altered just before the vote. It is really frustrating.
+NQ-27-04,Sena,It is really frustrating.,YES,VALID,I cannot keep rearranging everything because the agenda was altered just before the vote. It is really frustrating.
+NQ-27-04,Nuri,I am sorry I did not keep you informed.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-27-04,Nuri,I should have said something sooner.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-27-05,Sena,I know new questions came from residents has been stressful.,YES,VALID,I know new questions came from residents has been stressful. I can help sort out the neighborhood meeting with you.
+NQ-27-05,Sena,I can help sort out the neighborhood meeting with you.,YES,VALID,I know new questions came from residents has been stressful. I can help sort out the neighborhood meeting with you.
+NQ-27-05,Nuri,I understand. Let us agree on the next step and update the group.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-27-06,Sena,I owe you an apology for how I handled the neighborhood meeting.,YES,VALID,I owe you an apology for how I handled the neighborhood meeting. I can see that it affected the plan.
+NQ-27-06,Sena,I can see that it affected the plan.,YES,VALID,I owe you an apology for how I handled the neighborhood meeting. I can see that it affected the plan.
+NQ-27-06,Nuri,I had to make a choice because new questions came from residents.,YES,VALID,I had to make a choice because new questions came from residents. Please consider my position too.
+NQ-27-06,Nuri,Please consider my position too.,YES,VALID,I had to make a choice because new questions came from residents. Please consider my position too.
+NQ-28-01,Remi,I noticed the experiment setup was moved to a different table.,YES,VALID,I noticed the experiment setup was moved to a different table. Could we talk through it before deciding what to do?
+NQ-28-01,Remi,Could we talk through it before deciding what to do?,YES,VALID,I noticed the experiment setup was moved to a different table. Could we talk through it before deciding what to do?
+NQ-28-01,Hale,"This has been difficult for me as well, and I am tired of the confusion.",YES,VALID,"This has been difficult for me as well, and I am tired of the confusion."
+NQ-28-02,Remi,Please understand why I relocated the experiment.,YES,VALID,"Please understand why I relocated the experiment. The original table had no electricity, and I had to make a choice."
+NQ-28-02,Remi,"The original table had no electricity, and I had to make a choice.",YES,VALID,"Please understand why I relocated the experiment. The original table had no electricity, and I had to make a choice."
+NQ-28-02,Hale,We can sort this out together.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-28-02,Hale,I am happy to help where I can.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-28-03,Remi,Perfect timing. The experiment setup was moved to a different table. Exactly the surprise we needed.,YES,VALID,Perfect timing. The experiment setup was moved to a different table. Exactly the surprise we needed.
+NQ-28-03,Hale,I am sorry I did not keep you informed. I should have said something sooner.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-28-04,Remi,I am frustrated that the experiment setup was moved to a different table.,YES,VALID,I am frustrated that the experiment setup was moved to a different table. It has made the science fair display much harder.
+NQ-28-04,Remi,It has made the science fair display much harder.,YES,VALID,I am frustrated that the experiment setup was moved to a different table. It has made the science fair display much harder.
+NQ-28-04,Hale,I understand. Let us agree on the next step and update the group.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-28-05,Remi,That sounds difficult.,YES,VALID,"That sounds difficult. If the original table had no electricity, we can work through the science fair display together."
+NQ-28-05,Remi,"If the original table had no electricity, we can work through the science fair display together.",YES,VALID,"That sounds difficult. If the original table had no electricity, we can work through the science fair display together."
+NQ-28-05,Hale,I had to make a choice because the original table had no electricity.,YES,VALID,I had to make a choice because the original table had no electricity. Please consider my position too.
+NQ-28-05,Hale,Please consider my position too.,YES,VALID,I had to make a choice because the original table had no electricity. Please consider my position too.
+NQ-28-06,Remi,I was wrong not to communicate before I relocated the experiment.,YES,VALID,I was wrong not to communicate before I relocated the experiment. I am sorry about that.
+NQ-28-06,Remi,I am sorry about that.,YES,VALID,I was wrong not to communicate before I relocated the experiment. I am sorry about that.
+NQ-28-06,Hale,"Wonderful, apparently dealing with the science fair display is effortless now.",YES,VALID,"Wonderful, apparently dealing with the science fair display is effortless now. Good to know."
+NQ-28-06,Hale,Good to know.,YES,VALID,"Wonderful, apparently dealing with the science fair display is effortless now. Good to know."
+NQ-29-01,Eli,I see that the book selection changed without a poll.,YES,VALID,I see that the book selection changed without a poll. Let us review the reading club together when there is time.
+NQ-29-01,Eli,Let us review the reading club together when there is time.,YES,VALID,I see that the book selection changed without a poll. Let us review the reading club together when there is time.
+NQ-29-01,Bora,We can sort this out together.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-29-01,Bora,I am happy to help where I can.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-29-02,Eli,I felt I had no option but to act: the first title was out of print.,YES,VALID,I felt I had no option but to act: the first title was out of print. I was trying to help with the reading club.
+NQ-29-02,Eli,I was trying to help with the reading club.,YES,VALID,I felt I had no option but to act: the first title was out of print. I was trying to help with the reading club.
+NQ-29-02,Bora,I am sorry I did not keep you informed.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-29-02,Bora,I should have said something sooner.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-29-03,Eli,"Oh, fantastic, the book selection changed without a poll.",YES,VALID,"Oh, fantastic, the book selection changed without a poll. What a wonderfully smooth way to handle the reading club."
+NQ-29-03,Eli,What a wonderfully smooth way to handle the reading club.,YES,VALID,"Oh, fantastic, the book selection changed without a poll. What a wonderfully smooth way to handle the reading club."
+NQ-29-03,Bora,I understand.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-29-03,Bora,Let us agree on the next step and update the group.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-29-04,Eli,This is getting exhausting: the book selection changed without a poll.,YES,VALID,This is getting exhausting: the book selection changed without a poll. I needed a warning.
+NQ-29-04,Eli,I needed a warning.,YES,VALID,This is getting exhausting: the book selection changed without a poll. I needed a warning.
+NQ-29-04,Bora,I had to make a choice because the first title was out of print.,YES,VALID,I had to make a choice because the first title was out of print. Please consider my position too.
+NQ-29-04,Bora,Please consider my position too.,YES,VALID,I had to make a choice because the first title was out of print. Please consider my position too.
+NQ-29-05,Eli,I am happy to help with the reading club if that eases the pressure.,YES,VALID,You have a lot going on. I am happy to help with the reading club if that eases the pressure.
+NQ-29-05,Bora,"Wonderful, apparently dealing with the reading club is effortless now.",YES,VALID,"Wonderful, apparently dealing with the reading club is effortless now. Good to know."
+NQ-29-06,Eli,I am sorry I selected another book without speaking to you.,YES,VALID,I am sorry I selected another book without speaking to you. I should have checked first.
+NQ-29-06,Eli,I should have checked first.,YES,VALID,I am sorry I selected another book without speaking to you. I should have checked first.
+NQ-29-06,Bora,"This has been difficult for me as well, and I am tired of the confusion.",YES,VALID,"This has been difficult for me as well, and I am tired of the confusion."
+NQ-30-01,Defne,I wanted to check something: the CV review session was shortened without warning. Can we clarify the plan?,YES,VALID,I wanted to check something: the CV review session was shortened without warning. Can we clarify the plan?
+NQ-30-01,Tuna,I am sorry I did not keep you informed. I should have said something sooner.,YES,VALID,I am sorry I did not keep you informed. I should have said something sooner.
+NQ-30-02,Defne,I only shortened the review session because another workshop ran over time; I do not think that makes me careless.,YES,VALID,I only shortened the review session because another workshop ran over time; I do not think that makes me careless.
+NQ-30-02,Tuna,I understand. Let us agree on the next step and update the group.,YES,VALID,I understand. Let us agree on the next step and update the group.
+NQ-30-03,Defne,"Brilliant, apparently the CV review session was shortened without warning is our new plan. Very helpful indeed.",YES,VALID,"Brilliant, apparently the CV review session was shortened without warning is our new plan. Very helpful indeed."
+NQ-30-03,Tuna,I had to make a choice because another workshop ran over time. Please consider my position too.,YES,VALID,I had to make a choice because another workshop ran over time. Please consider my position too.
+NQ-30-04,Defne,I cannot keep rearranging everything because the CV review session was shortened without warning.,YES,VALID,I cannot keep rearranging everything because the CV review session was shortened without warning. It is really frustrating.
+NQ-30-04,Tuna,"Wonderful, apparently dealing with the career event is effortless now.",YES,VALID,"Wonderful, apparently dealing with the career event is effortless now. Good to know."
+NQ-30-05,Defne,I know another workshop ran over time has been stressful.,YES,VALID,I know another workshop ran over time has been stressful. I can help sort out the career event with you.
+NQ-30-05,Defne,I can help sort out the career event with you.,YES,VALID,I know another workshop ran over time has been stressful. I can help sort out the career event with you.
+NQ-30-05,Tuna,"This has been difficult for me as well, and I am tired of the confusion.",YES,VALID,"This has been difficult for me as well, and I am tired of the confusion."
+NQ-30-06,Defne,I owe you an apology for how I handled the career event.,YES,VALID,I owe you an apology for how I handled the career event. I can see that it affected the plan.
+NQ-30-06,Defne,I can see that it affected the plan.,YES,VALID,I owe you an apology for how I handled the career event. I can see that it affected the plan.
+NQ-30-06,Tuna,We can sort this out together.,YES,VALID,We can sort this out together. I am happy to help where I can.
+NQ-30-06,Tuna,I am happy to help where I can.,YES,VALID,We can sort this out together. I am happy to help where I can.
